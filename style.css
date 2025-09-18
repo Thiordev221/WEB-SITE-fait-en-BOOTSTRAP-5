@@ -1,0 +1,250 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.nav-link.active{
+    color: #ffc800 !important;
+}
+#header{
+    position: relative;
+    background: url('img/team/header-bg.jpg ');
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+#header .title{
+    margin-top: 50vh;
+    color: white;
+}
+.title h3{ 
+    font-size: 2em;
+    text-transform: capitalize;
+}
+.title h1{ 
+    font-size: 4em;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+.title button{
+    background-color: rgb(255, 191, 0);
+    color: white;
+}
+.title button:hover{
+    background-color: rgb(127, 100, 4);
+}
+.nav-link{
+    margin: 0 1em;
+    font-size: 1.2em;
+}
+nav .nav-link:hover{
+    color: rgb(255, 213, 0);
+}
+.section1{
+    padding-bottom: 6em;
+}
+.section{
+    margin-top: 5em;
+    margin-bottom: 3em;
+}
+.logo div{
+    width: 8em;
+    height: 8em;
+    background-color: rgb(255, 191, 0);
+    border-radius: 50%;
+    margin-bottom: 1em;
+}
+.logo div i{
+    font-size: 4em;
+    color: white;
+}
+.portfolio-img{
+    position: relative;
+    transition: 0.375s;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 191, 0);
+    opacity: 0;
+}
+.plus{
+    font-size: 7em;
+    color: white;
+}
+.portfolio-img:hover img{
+    transition: 0.375s;
+}
+.portfolio-img:hover .overlay{
+    cursor: pointer;
+    transition: 0.375s;
+    opacity: 0.9;
+}
+.timeline{
+    list-style: none;
+    position: relative;
+}
+.li-timeline{
+    margin-top: 10em;
+}
+    
+    .timeline::before{
+           position: absolute;
+           top: 0;
+           left: 50%;
+           bottom: 0;
+           width: 2px;
+           content: '';
+           transform: translateX(-55%);
+           background-color: rgb(212, 211, 211);
+       }
+       .timeline .timeline-image {
+            position: absolute;
+            z-index: 100;
+            left: 50%;
+            transform: translateX(-50% );
+            width: 150px;
+            height: 150px;
+            margin-left: 0;
+            text-align: center;
+            color: white;
+            border: 7px solid #e9ecef;
+            border-radius: 100%;
+            background-color: #ffc800;
+        }
+        #timeline-background{
+            position: absolute;
+            z-index: 100;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 150px;
+            margin-left: 0;
+            bottom: -10em;
+            text-align: center;
+            color: white;
+            border: 7px solid #e9ecef;
+            border-radius: 100%;
+            background-color: #ffc800;
+            font-size: 0.8em;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+            #timeline-background+div{
+                opacity: 0;
+            }
+        .container2{
+            text-align: left;
+        }
+        .container1{
+            text-align: right;
+        }
+#about{
+    margin-bottom: 7em;
+}
+.container-team{
+    width: 15em;
+    height: 15em;
+    border: 8px solid #e9ecef;
+    border-radius: 50%;
+}
+footer{
+    width: 100%;
+}
+#contact{
+    position: relative;
+    width: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9),rgba(0, 0, 0, 0.9));
+}
+
+#background-footer{
+    position: absolute;
+    left: 0;
+    top: 2em;
+    z-index: 1;
+    pointer-events: none;
+}
+footer .container,
+footer .container-fluid {
+    position: relative;
+    z-index: 2; /* devant */
+}
+        @media (min-width:769px) and (max-width:992px) {
+             .timeline .timeline-image {
+                width: 100px;
+                height: 100px;
+            }
+            #timeline-background{
+                     width: 100px;
+                     height: 100px;
+                    bottom: -7em;
+                    font-weight: bold;
+                 }
+        
+        }
+
+@media (max-width: 768px) {
+    #header .title{
+        margin-top: 30vh;
+    }
+    .timeline::before{
+        position: absolute;
+        left: 40px;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        content: '';
+        background-color: rgb(212, 211, 211);
+    }
+    .timeline .timeline-image {
+        position: absolute;
+        z-index: 100;
+        left: 2.5em;
+        width: 80px;
+        height: 80px;
+        margin-left: 0;
+        text-align: center;
+        color: white;
+        border: 7px solid #e9ecef;
+        border-radius: 100%;
+        background-color: #ffc800;
+    }
+  
+    #timeline-background{
+        position: absolute;
+        z-index: 100;
+        left: 3em;
+        width: 80px;
+        height: 80px;
+        margin-left: 0;
+        bottom: -5em;
+        text-align: center;
+        color: white;
+        border: 7px solid #e9ecef;
+        border-radius: 100%;
+        background-color: #ffc800;
+        font-size: 0.8em;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    .timeline-text{
+        text-align: right;
+    }
+}

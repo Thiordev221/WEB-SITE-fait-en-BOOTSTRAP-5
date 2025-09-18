@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start Boostrap</title>
+    <link rel="stylesheet" href="bootstrap5/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbarResponsive" >
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top border-top border-danger border-2 py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="img/team/navbar-logo.svg" width="200" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fw-bold fs-5">MENU</span><span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header id="header">
+        <div class="title container-fluid text-center">
+
+            <h3>Welcome To Our studio!</h3>
+            <h1>it's nice to meet you</h1>
+            <button class="btn btn-lg fw-bold py-3 px-4">TELL ME MORE</button>
+        </div>
+    </header>
+    <main>
+        <section class="container section1" id="services">
+            <div class="container-fluid text-center section">
+                <h2 class="fw-bold fs-1">SERVICES</h2>
+                <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="container-fluid row">
+                <div class="logo col-lg-4 col-sm-12 d-flex flex-column align-items-center text-center">
+                    <div class="d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <h3 class="fw-bold">E-commerce</h3>
+                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam
+                        architecto quo
+                        inventore harum ex magni, dicta impedit.</p>
+                </div>
+                <div class="logo col-lg-4 col-sm-12 d-flex flex-column align-items-center text-center">
+                    <div class="d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h3 class="fw-bold">Resonsive Design</h3>
+                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam
+                        architecto quo
+                        inventore harum ex magni, dicta impedit.</p>
+                </div>
+                <div class="logo col-lg-4 col-sm-12 d-flex flex-column align-items-center text-center">
+                    <div class="d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h3 class="fw-bold">Web Security</h3>
+                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam
+                        architecto quo
+                        inventore harum ex magni, dicta impedit.</p>
+                </div>
+            </div>
+        </section>
+        <section class="container-fluid section1 bg-light pt-5" id="portfolio">
+            <div class="container text-center section mb-2">
+                <h2 class="fw-bold fs-1">PORTFOLIO</h2>
+                <p class="text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="container row mx-auto">
+                <div class="col-lg-4 col-md-6 col-sm-12 text-center bg-light my-2 ">
+                    <div class="bg-white text-center shadow-sm pb-2 portfolio-item">
+                        <div class="portfolio-img">
+                            <img id="img1" src="img/portfolio/1.jpg" alt="Threads" class="img-fluid w-100">
+                            <div class="overlay">
+                                <span class="plus">+</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-2">THREADS</h3>
+                        <p class="text-muted">Illustrator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 text-center bg-light my-2 ">
+                    <div class="bg-white text-center shadow-sm pb-2 portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="img/portfolio/2.jpg" alt="Threads" class="img-fluid w-100">
+                            <div class="overlay">
+                                <span class="plus">+</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-2">Explore</h3>
+                        <p class="text-muted">Graphic Design</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 text-center bg-light my-2 ">
+                    <div class="bg-white text-center shadow-sm pb-2 portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="img/portfolio/3.jpg" alt="Threads" class="img-fluid w-100">
+                            <div class="overlay">
+                                <span class="plus">+</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-2">Finish</h3>
+                        <p class="text-muted">Identity</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 text-center bg-light my-2 ">
+                    <div class="bg-white text-center shadow-sm pb-2 portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="img/portfolio/4.jpg" alt="Threads" class="img-fluid w-100">
+                            <div class="overlay">
+                                <span class="plus">+</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-2">Lines</h3>
+                        <p class="text-muted">Branding</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 text-center bg-light my-2 ">
+                    <div class="bg-white text-center shadow-sm pb-2 portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="img/portfolio/5.jpg" alt="Threads" class="img-fluid w-100">
+                            <div class="overlay">
+                                <span class="plus">+</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-2">Southwest</h3>
+                        <p class="text-muted">Website Design</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 text-center bg-light my-2 ">
+                    <div class="bg-white text-center shadow-sm pb-2 portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="img/portfolio/6.jpg" alt="Threads" class="img-fluid w-100">
+                            <div class="overlay">
+                                <span class="plus">+</span>
+                            </div>
+                        </div>
+                        <h3 class="mt-2">Window</h3>
+                        <p class="text-muted">Photography</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="container-fluid section1 bg-white" id="about">
+            <div class="container text-center section mb-4">
+                <h2 class="fw-bold fs-1">Our Amazing Team</h2>
+                <p class="text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="container">
+                <ul class="list-unstyled timeline">
+
+                    <li class="li-timeline">
+                        <div class=" timeline-image">
+                            <img src="img/about/1.jpg" class="img-fluid rounded-circle" alt="">
+                        </div>
+                        <div class="timeline-text container container2">
+                            <h3>2009-2011 <br> Our Humble Beginnings</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet, <br>consectetur adipisicing elit. <br>
+                                Sunt ut voluptatum eius<br>
+                                sapiente, totam reiciendis <br> temporibus qui quibusdam, recusandae <br> sit vero unde,
+                                sed,
+                                incidunt et ea quo dolore <br> laudantium consectetur!</p>
+
+                        </div>
+                    </li>
+                    <li class="li-timeline">
+                        <div class=" timeline-image">
+                            <img src="img/about/2.jpg" class="img-fluid rounded-circle" alt="">
+                        </div>
+                        <div class="timeline-text container  container1">
+                            <h3>March 2011 <br>An Agency is Born</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet, <br>consectetur adipisicing elit. <br>
+                                Sunt ut voluptatum eius<br>
+                                sapiente, totam reiciendis <br> temporibus qui quibusdam, recusandae <br> sit vero unde,
+                                sed,
+                                incidunt et ea quo dolore <br> laudantium consectetur!</p>
+
+                        </div>
+                    </li>
+                    <li class="li-timeline">
+                        <div class=" timeline-image">
+                            <img src="img/about/3.jpg" class="img-fluid rounded-circle" alt="">
+                        </div>
+                        <div class="timeline-text container container2">
+
+                            <h3>December 2015 <br>Transition to Full Service</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet, <br>consectetur adipisicing elit. <br>
+                                Sunt ut voluptatum eius<br>
+                                sapiente, totam reiciendis <br> temporibus qui quibusdam, recusandae <br> sit vero unde,
+                                sed,
+                                incidunt et ea quo dolore <br> laudantium consectetur!</p>
+
+                        </div>
+                    </li>
+                    <li class="li-timeline">
+                        <div class=" timeline-image">
+                            <img src="img/about/4.jpg" class="img-fluid rounded-circle" alt="">
+                        </div>
+                        <div class="timeline-text container container1">
+                            <h3>July 2020 <br>Phase Two Expansion</h3>
+                            <p class="text-muted">Lorem ipsum dolor sit amet, <br>consectetur adipisicing elit. <br>
+                                Sunt ut voluptatum eius<br>
+                                sapiente, totam reiciendis <br> temporibus qui quibusdam, recusandae <br> sit vero unde,
+                                sed,
+                                incidunt et ea quo dolore <br> laudantium consectetur!</p>
+                        </div>
+                    </li>
+                    <li class="li-timeline">
+                        <div id="timeline-background">
+                            Be Part <br>Of Our <br>Story!
+                        </div>
+                        <div>
+                            llk
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="container-fluid section1 bg-light pt-3  " id="team">
+            <div class="container text-center section mb-5">
+                <h2 class="fw-bold fs-1">Our Amazing Team</h2>
+                <p class="text-muted">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="container-fluid ">
+                <div class="row mt-4 container-fluid ">
+                    <div class="col-lg-4 col-md-12 text-center d-flex flex-column align-items-center mb-5">
+                        <div class="container-team">
+                            <img class="img-fluid w-100 rounded-circle" src="img/team/1.jpg" alt="">
+                        </div>
+                        <h3 class="mt-3 fw-bold">Parvan Anand</h3>
+                        <p class="fs-4 text-muted">Lead designer</p>
+                        <div class=" container d-flex justify-content-center gap-3">
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-twitter text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-facebook-f text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-linkedin-in text-white"></i></span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12 text-center d-flex flex-column align-items-center mb-5">
+                        <div class="container-team">
+                            <img class="img-fluid w-100 rounded-circle" src="img/team/2.jpg" alt="">
+                        </div>
+                        <h3 class="mt-3 fw-bold">Diana Petersen</h3>
+                        <p class="fs-4 text-muted">Lead Marketer</p>
+                        <div class=" container d-flex justify-content-center gap-3">
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-twitter text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-facebook-f text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-linkedin-in text-white"></i></span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12 text-center d-flex flex-column align-items-center mb-5">
+                        <div class="container-team">
+                            <img class="img-fluid w-100 rounded-circle" src="img/team/3.jpg" alt="">
+                        </div>
+                        <h3 class="mt-3 fw-bold">Lary Parker</h3>
+                        <p class="fs-4 text-muted">Lead Developer</p>
+                        <div class=" container d-flex justify-content-center gap-3">
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-twitter text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-facebook-f text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-linkedin-in text-white"></i></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="container text-center">
+                    <p class="text-muted fs-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque,
+                        laboriosam veritatis, quos non quis ad perspiciatis, <br> totam corporis ea, alias ut unde.</p>
+                </div>
+            </div>
+        </section>
+        <section class="container-fluid mb-3 bg-white pt-3 mt-5  ">
+            <div class="row">
+                <div class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center">
+                    <div style="width: 10em; height: 5em;">
+                        <img src="img/logos/microsoft.svg" class="img-fluid w-100" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center">
+                    <div style="width: 8em; height: 5em;">
+                        <img src="img/logos/google.svg" class="img-fluid w-100" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center">
+                    <div style="width: 10em; height: 5em;">
+                        <img src="img/logos/facebook.svg" class="img-fluid w-100" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-3 d-flex justify-content-center">
+                    <div style="width: 6.5em; height: 5em;">
+                        <img src="img/logos/ibm.svg" class="img-fluid w-100" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+       <footer>
+         <div class="section1  pt-3  relative" id="contact">
+            <img src="img/map-image.png" class="img-fluid " id="background-footer" alt="">
+            <div class="container text-center section mb-5">
+                <h2 class="fw-bold fs-1 text-white">CONTACT US</h2>
+                <p class="text-white">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="container-fluid d-flex justify-content-center">
+                <div class="container row">
+                    <div class="col-sm-12 col-md-6">
+                        <input type="text" placeholder="Your Name*" class="form-control mb-5 py-4">
+                        <input type="text" placeholder="Your Email*" class="form-control mb-5 py-4">
+                        <input type="text" placeholder="Your Phone*" class="form-control mb-5 py-4">
+                    </div>
+                    <div class="col-sm-12 col-md-6">
+                        <textarea name="" id="" placeholder="Your Message*" class="form-control" rows="13"></textarea>
+                    </div>
+                    <div class="col-12 container d-flex justify-content-center">
+                        <button class="btn btn-lg bg-warning text-white fw-bold py-4 px-5 mt-3"> SEND MESSAGE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid d-flex justify-content-center align-items-center my-3">
+            <div class="container row">
+            <div class="col-sm-12 col-lg-4 text-center">
+                <p>Copyright &copy; Your Website 2023</p>
+            </div>
+            <div class="col-sm-12 col-lg-4">
+                <div class=" container d-flex justify-content-center gap-3">
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-twitter text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-facebook-f text-white"></i></span>
+                            <span class="p-2 bg-dark rounded-circle"><i
+                                    class="fa-brands fa-linkedin-in text-white"></i></span>
+                        </div>
+            </div>
+            <div class="col-sm-12 col-lg-4 text-center">
+                <p>Privacy Police    Terms Use</p>
+            </div>
+        </div>
+        </div>
+       </footer>
+    <script src="bootstrap5/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
